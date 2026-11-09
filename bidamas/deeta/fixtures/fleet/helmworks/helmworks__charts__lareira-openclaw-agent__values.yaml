@@ -119,7 +119,7 @@ pleme-microservice:
   ingress:
     enabled: true
     className: nginx
-    host: openclaw-agent-dev.a internal domain
+    host: openclaw-agent-dev.example.net
     tls:
       enabled: true
       issuer: letsencrypt-prod
